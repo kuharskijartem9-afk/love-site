@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Для тебя ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #ff9eb5, #ffc3a0);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 40px 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.text-box {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+  white-space: pre-line;
+  animation: slideUp 2s ease;
+}
+
+button {
+  margin-top: 20px;
+  padding: 15px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 20px;
+  background: #ff4d88;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #ff1a66;
+}
+
+.hidden-text {
+  display: none;
+  margin-top: 20px;
+  animation: fadeIn 1s ease;
+}
+
+/* анімації */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* сердечки */
+.heart {
+  position: fixed;
+  bottom: -10px;
+  animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+  0% {transform: translateY(0); opacity: 1;}
+  100% {transform: translateY(-100vh); opacity: 0;}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="text-box">
+Приветик,этот сайт хочу посвятить тебе,моей самой красивой и хорошенькой девочке Лизочке❤️
+
+Ну чтож,начну с прошлого.Я очень рад что встретил тебя,и кстати на таком интересном событие,как выпускной, честно,я даже и близко не представлял что мы будем вместе,но после выпускного когда мы сидели все вместе,я был очень рад,ведь тот момент мне запомнился навсегда,тогда был день нашего знакомства,он очень запоминающийся)
+
+Помнишь когда они ушли за кроссовками а мы сидели и болтали?) тогда я был вне себе от радости,что просто поговорил с тобой,что нашли общую тему для разговора,но и когда пошли тебя отводить домой по дороге тоже болтали (слава богу что мы болтали только вдвоем,а Райда с Аминой)тогда мне было очень весело,и ище тогда эта роза,ну прям легенда хахпха
+И когда ты сказала чтоб Райда дал мне твой юз,я тогда был вне себе от радости,и я просыпаюсь на следующий день и вижу как он скинул твой юз,ну просто бинго,я тогда был очень-очень очень рад,и сразу же написал тебе,и потом пошли гулять,вот летом это просто что-то с чем-то было
+
+Потом мы начали общаться всё больше и постепенно открывались друг другу,и выходили гулять, и настаёт тот момент когда ты пишешь что я тебе нравлюсь,я отвечаю взаимностью,и тогда мы ище погуляли,я это никогда не забуду,очень хорошие воспоминания с тобой,но все ище впереди)
+
+Скоро будет уже 8 месяц как мы вместе,я очень рад этому,дальше больше, люблю тебя очень-очень сильно 🫂💋
+
+И когда мы ссоримся то в некоторых моментах я могу что-то сказать лишнее,не обращай на это внимание,у меня так часто, постараюсь контролировать себя,и измениться ради тебя,прости меня за это принцесса моя❤️
+
+Спасибо тебе за всё что делаешь для меня и стараешься,я считаю что мы прекрасная пара,не все из пар могут столько продержаться,аж целых 8 месяцев,хихи,мы уже прошли больше чем 30%пар а то и больше,и надеюсь останемся навсегда в этих прекрасных отношениях 
+
+Люблю тебя очень сильно моя любимая и хорошенькая девочка лизуня🫂🥹❤️
+
+</div>
+
+<button onclick="showText()">нажми сюда ❤️</button>
+
+<div class="hidden-text" id="secret">
+  <div class="text-box">
+    Ты самая лучшая в моей жизни ❤️  
+    Я очень тебя люблю 💋
+  </div>
+</div>
+
+</div>
+
+<script>
+function showText() {
+  document.getElementById("secret").style.display = "block";
+}
+
+// сердечки
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  heart.style.animationDuration = (3 + Math.random() * 2) + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
